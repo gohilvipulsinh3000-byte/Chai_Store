@@ -1,0 +1,116 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chai Vibes | Har Sip Mein Sukoon</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <a href="/" class="logo">☕ Chai<span>Vibes</span></a>
+
+        <nav>
+            <a href="/" class="active">Home</a>
+            <a href="#our-chai">Our Chai</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#our-chai" class="nav-btn">Explore Chai ↗</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="tagline">🌿 TRADITIONAL INDIAN CHAI</p>
+
+            <h1>Har Sip Mein<br>
+                <span>Sukoon</span>
+            </h1>
+
+            <p class="description">
+                Freshly brewed chai, made with love.
+                Every cup brings warmth, happiness and a little magic.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#our-chai" class="btn primary">☕ Explore Chai →</a>
+                <a href="#about" class="btn secondary">Our Story</a>
+            </div>
+
+            <div class="features">
+                <div>🌱 <span>Natural Ingredients</span></div>
+                <div>❤️ <span>Made with Love</span></div>
+                <div>🍵 <span>Authentic Taste</span></div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="chai-circle">
+                <span>☕</span>
+            </div>
+            <p class="image-caption">A perfect cup of happiness ✨</p>
+        </div>
+    </section>
+
+    <!-- Chai Cards -->
+    <section class="chai-section" id="our-chai">
+        <div class="section-heading">
+            <p class="tagline">OUR SPECIALITIES</p>
+            <h2>Find Your Perfect <span>Chai</span></h2>
+            <p>Every cup has a story. Which one is yours?</p>
+        </div>
+
+        <div class="chai-container">
+
+            <div class="chai-card">
+                <div class="chai-icon">🍵</div>
+                <h3>Masala Chai</h3>
+                <p>A perfect blend of tea, milk and aromatic Indian spices.</p>
+                <a href="all_chai/">Explore More →</a>
+            </div>
+
+            <div class="chai-card ginger">
+                <div class="chai-icon">🫚</div>
+                <h3>Ginger Chai</h3>
+                <p>A warming cup of chai with the fresh taste of ginger.</p>
+                <a href="all_chai/">Explore More →</a>
+            </div>
+
+            <div class="chai-card elaichi">
+                <div class="chai-icon">🌿</div>
+                <h3>Elaichi Chai</h3>
+                <p>Rich aroma, smooth taste and the goodness of cardamom.</p>
+                <a href="all_chai/">Explore More →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="about-icon">🫖</div>
+        <div>
+            <p class="tagline">A LITTLE CUP OF JOY</p>
+            <h2>Chai is not just a drink,<br>
+                <span>it's an emotion.</span>
+            </h2>
+            <p>From the first sip in the morning to evening conversations,
+                chai makes every moment special.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <a href="/" class="logo">☕ Chai<span>Vibes</span></a>
+        <p>Made with ❤️ and a whole lot of chai.</p>
+        <p class="copyright">© 2026 Chai Vibes | All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

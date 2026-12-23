@@ -1,0 +1,112 @@
+{% extends "base.html" %}
+
+{% block title %}
+All Chai
+{% endblock %}
+
+{% block content %}
+
+<!-- Header -->
+<header class="bg-amber-900 text-white shadow-lg">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-8 py-5">
+        <h1 class="text-3xl font-bold">☕ Chai Store</h1>
+
+        <nav class="space-x-6 text-lg">
+            <a href="/" class="hover:text-orange-300">Home</a>
+            <a href="{% url 'all_chai' %}" class="hover:text-orange-300">Chai Menu</a>
+            <a href="#" class="hover:text-orange-300">About</a>
+            <a href="#" class="hover:text-orange-300">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<!-- Banner -->
+<section class="bg-gradient-to-r from-amber-900 to-purple-700 py-12">
+
+    <h1 class="text-5xl text-center font-bold text-white">
+        Chai Available
+    </h1>
+
+    <p class="text-center text-orange-200 text-xl mt-4">
+        Enjoy a fresh and delicious cup of tea every day. ☕
+    </p>
+
+</section>
+
+<!-- Cards -->
+<div class="flex flex-wrap justify-center gap-8 px-6 py-10 bg-orange-50">
+
+{% for chai in chais %}
+
+<div class="bg-white rounded-3xl shadow-xl overflow-hidden w-72 hover:scale-105 transition duration-300">
+
+    <img src="{{ chai.image.url }}"
+         alt="{{ chai.name }}"
+         class="w-full h-64 object-cover">
+
+    <div class="p-6">
+
+        <h2 class="text-3xl font-bold text-gray-800">
+            {{ chai.name }}
+        </h2>
+
+        <span class="inline-block mt-3 px-4 py-1 rounded-full bg-orange-100 text-orange-700 font-semibold">
+            {{ chai.get_type_display }}
+        </span>
+
+        <div class="flex items-center justify-between mt-8">
+
+            <span class="text-2xl font-bold text-gray-800">
+                ⭐ 5
+            </span>
+
+            <button class="bg-orange-500 hover:bg-orange-600 text-white px-5 py-2 rounded-xl font-semibold">
+                Add
+            </button>
+
+        </div>
+
+        <a href="{% url 'chai_detail' chai.id %}"
+           class="block text-center mt-4 bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-xl text-lg font-bold">
+            Description
+        </a>
+
+    </div>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+<!-- Footer -->
+<footer class="bg-amber-900 text-white mt-10">
+
+    <div class="max-w-7xl mx-auto px-8 py-8 text-center">
+
+        <h2 class="text-2xl font-bold">
+            ☕ Chai Store
+        </h2>
+
+        <p class="mt-3 text-orange-200">
+            Fresh Chai | Best Quality | Fast Service
+        </p>
+
+        <div class="flex justify-center gap-8 mt-5">
+            <a href="/" class="hover:text-orange-300">Home</a>
+            <a href="{% url 'all_chai' %}" class="hover:text-orange-300">Menu</a>
+            <a href="#" class="hover:text-orange-300">About</a>
+            <a href="#" class="hover:text-orange-300">Contact</a>
+        </div>
+
+        <hr class="my-5 border-orange-400">
+
+        <p class="text-sm text-gray-300">
+            © 2026 Chai Store. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+{% endblock %}

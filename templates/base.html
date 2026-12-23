@@ -1,0 +1,19 @@
+{% load static %}
+{% load static tailwind_tags %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>
+        {% block title %}
+        My Website
+        {% endblock %}
+    </title>
+
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+    {% tailwind_css %}
+</head>
+<body>
+    {% block content %}
+    {% endblock %}
+</body>
+</html>

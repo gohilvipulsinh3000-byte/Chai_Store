@@ -1,0 +1,390 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff8e9;
+    color: #fff8e9;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: #10291d;
+    border-bottom: 1px solid #ffffff20;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.logo {
+    color: #fff5dd;
+    font-size: 28px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #ffad35;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    color: #fff5dd;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: #ffad35;
+}
+
+.nav-btn {
+    padding: 11px 20px;
+    color: #10291d;
+    background: #ffad35;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: #ffca76;
+    transform: translateY(-2px);
+}
+
+/* Hero */
+.hero {
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 75px 9%;
+    background:
+        radial-gradient(ellipse at 85% 40%, #b94c17 0%, transparent 38%),
+        linear-gradient(115deg, #0b2418, #183a25 57%, #71300f);
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.tagline {
+    color: #ffb33f;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 6vw, 78px);
+    line-height: 1.08;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #ffad35;
+}
+
+.description {
+    color: #f5e9d3;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 470px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+.btn {
+    padding: 14px 24px;
+    border-radius: 35px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.primary {
+    background: #ffad35;
+    color: #183321;
+}
+
+.secondary {
+    color: #fff5dd;
+    border: 1px solid #ffad35;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px #00000030;
+}
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 55px;
+    font-size: 14px;
+}
+
+.features span {
+    color: #f5e9d3;
+    font-size: 12px;
+}
+
+/* Hero illustration */
+.hero-image {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 220px;
+}
+
+.chai-circle {
+    width: min(320px, 75vw);
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: radial-gradient(circle, #ffcf83, #d9792d 55%, #57260e);
+    border: 8px solid #ffcb7a60;
+    box-shadow: 0 20px 60px #00000045;
+}
+
+.chai-circle span {
+    font-size: clamp(100px, 15vw, 180px);
+    filter: drop-shadow(0 12px 12px #48200b70);
+}
+
+.image-caption {
+    margin-top: 22px;
+    color: #ffce83;
+    font-style: italic;
+}
+
+/* Chai section */
+.chai-section {
+    padding: 75px 7%;
+    background: #fff8e9;
+    color: #193522;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: clamp(28px, 4vw, 40px);
+    margin-bottom: 12px;
+}
+
+.section-heading h2 span,
+.about-section h2 span {
+    color: #d77922;
+}
+
+.section-heading > p:last-child {
+    color: #756d5e;
+}
+
+.chai-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.chai-card {
+    padding: 30px;
+    min-height: 260px;
+    border-radius: 22px;
+    background: linear-gradient(145deg, #183a27, #0b2418);
+    color: #fff5dd;
+    box-shadow: 0 10px 30px #47321b12;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.chai-card.ginger {
+    background: linear-gradient(145deg, #a84819, #65260f);
+}
+
+.chai-card.elaichi {
+    background: linear-gradient(145deg, #315b35, #122a1c);
+}
+
+.chai-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px #47321b25;
+}
+
+.chai-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.chai-card h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.chai-card p {
+    color: #f5e9d3;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.chai-card a {
+    color: #ffbf58;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* About */
+.about-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    padding: 70px 9%;
+    background: linear-gradient(120deg, #f6dfb5, #fff8e9);
+    color: #193522;
+}
+
+.about-icon {
+    font-size: 90px;
+}
+
+.about-section h2 {
+    font-size: clamp(27px, 4vw, 38px);
+    margin-bottom: 15px;
+}
+
+.about-section > div:last-child > p:last-child {
+    max-width: 600px;
+    line-height: 1.8;
+    color: #665d4f;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 38px 20px;
+    background: #0b2016;
+}
+
+footer .logo {
+    font-size: 25px;
+}
+
+footer p {
+    color: #e8d9bf;
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+footer .copyright {
+    color: #b9ab94;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* Responsive design */
+@media (max-width: 850px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 7%;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .description {
+        margin: auto;
+    }
+
+    .hero-buttons,
+    .features {
+        justify-content: center;
+    }
+
+    .hero-image {
+        margin-top: 15px;
+    }
+
+    .chai-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about-section {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 550px) {
+    .navbar nav {
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+
+    .chai-container {
+        grid-template-columns: 1fr;
+    }
+
+    .features {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .chai-section {
+        padding: 55px 6%;
+    }
+}
